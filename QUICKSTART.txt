@@ -1,0 +1,95 @@
+┌──────────────────────────────────────────────────────────┐
+│                  🎯 42 SLOT SNIPER                       │
+│                  Quick Start Guide                       │
+└──────────────────────────────────────────────────────────┘
+
+📦 INSTALLATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open Chrome → chrome://extensions/
+2. Enable "Developer Mode" (top right)
+3. Click "Load unpacked"
+4. Select the 42Sniper folder
+5. Pin to toolbar ✓
+
+🚀 USAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Go to: https://projects.intra.42.fr/projects/{project}/slots
+2. Click extension icon in toolbar
+3. Set "Watch until" time (e.g., 21:00)
+4. Click "Start Watching"
+5. Keep tab open in background
+6. Get notified when slots appear! 🔔
+
+📊 STATUS INDICATORS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔴 OFF          → Not monitoring
+🔵 RUNNING      → Actively polling (every 3s)
+🟢 SLOT FOUND   → Available slots detected!
+
+🔔 NOTIFICATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+When a new slot is found, you'll receive:
+✓ Chrome desktop notification
+✓ Audio beep (880Hz)
+✓ Voice announcement
+
+⚙️ KEY FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Real-time monitoring (3-second intervals)
+• Filter by time window (start now, end at your choice)
+• Shows up to 3 available slots in popup
+• Persistent settings (survives browser restart)
+• No page refresh needed
+• Non-blocking notifications
+
+🛠️ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❌ Not working?
+  → Reload extension in chrome://extensions/
+  → Make sure you're on a 42 Intra slots page
+  → Check that team_id is in the URL
+
+❌ No notifications?
+  → Allow Chrome notifications for the extension
+  → Check browser notification settings
+  → Ensure extension shows "RUNNING" status
+
+❌ No slots showing?
+  → Verify slots exist on the actual page
+  → Check "Watch until" time isn't too early
+  → Make sure tab is active in browser
+
+📁 PROJECT STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+42Sniper/
+├── manifest.json       → Extension config (Manifest V3)
+├── background.js       → Service worker (polling logic)
+├── popup.html          → Popup UI structure
+├── popup.js            → Popup UI logic
+├── styles.css          → Professional styling
+├── generate_icons.py   → Optional icon generator
+├── content.js          → Legacy script (reference)
+└── README.md           → Full documentation
+
+💡 PRO TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Set realistic end times to avoid late-night notifications
+• Keep 42 Intra tab open but can minimize window
+• Extension persists settings even after browser restart
+• Polling only happens when watching is enabled
+• Click "Stop Watching" to pause monitoring
+
+🔧 CONFIGURATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Poll Interval:      3000ms (3 seconds)
+Max Slots Display:  3 slots
+Beep Frequency:     880Hz
+Beep Duration:      300ms
+
+📚 RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Full Docs:  README.md
+Issues:     Check browser console (F12)
+Manifest:   V3 (latest Chrome Extension standard)
+
+Happy slot hunting! 🎯

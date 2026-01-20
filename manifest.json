@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "42 Slot Sniper",
+  "version": "1.0.0",
+  "description": "Monitor 42 Intra evaluation slots with real-time notifications.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "notifications",
+    "scripting",
+    "tts"
+  ],
+  "host_permissions": [
+    "https://projects.intra.42.fr/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
